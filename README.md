@@ -10,4 +10,4 @@ The methodology is described in Martinez, Schibuola and Beckworth (2026) "The Re
 ## Latest NGDP Expectations Gap Estimate
 ![NGDP Gap](figures/ngdp_gap_figure.png)
 
-*Last updated: 2026-11-02 19:40 UTC*
+*Last updated: 2026-11-28 22:24 UTC*
