@@ -1,4 +1,4 @@
-name: Quarterly Figure Update
+name: Monthly Figure Update
 
 on:
   schedule:
